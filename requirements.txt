@@ -36,3 +36,5 @@ pyrebase4==4.7.1
 pyjwt[crypto]==2.8.0
 
 psutil
+itsdangerous
+python-multipart
