@@ -1,6 +1,6 @@
 __pycache__
 dataset
-model
+# model
 routers/__pycache__
 # static/lib/bootstrap
 # static/lib/fontawesome
