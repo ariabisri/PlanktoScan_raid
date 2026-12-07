@@ -2,10 +2,10 @@ __pycache__
 dataset
 model
 routers/__pycache__
-static/lib/bootstrap
-static/lib/fontawesome
+# static/lib/bootstrap
+# static/lib/fontawesome
 static/uploads
-static/script.js
-static/style.css
+# static/script.js
+# static/style.css
 .env
 firebase-service-account.json
