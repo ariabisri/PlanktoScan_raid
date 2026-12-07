@@ -34,3 +34,5 @@ colorlog==6.9.0
 firebase-admin==6.2.0
 pyrebase4==4.7.1
 pyjwt[crypto]==2.8.0
+
+psutil
