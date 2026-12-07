@@ -4,7 +4,7 @@ model
 routers/__pycache__
 # static/lib/bootstrap
 # static/lib/fontawesome
-static/uploads
+# static/uploads
 # static/script.js
 # static/style.css
 .env
