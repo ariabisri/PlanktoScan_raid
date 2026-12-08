@@ -199,11 +199,11 @@ def get_model_mapping():
         "regnet": ('model/classification/regnet_model_plankton', "regnet"),
         
         # Modern architectures (.keras files)
-        "convnext_small": ('model/classification/ConvNeXtSmall500DataReplicated.keras', "ConvNeXtSmall"),
-        "convnext_tiny": ('model/classification/ConvNeXtTiny500DataReplicated.keras', "ConvNeXtTiny"),
+        "convnext_small": ('model_besar/classification/ConvNeXtSmall500DataReplicated.keras', "ConvNeXtSmall"),
+        "convnext_tiny": ('model_besar/classification/ConvNeXtTiny500DataReplicated.keras', "ConvNeXtTiny"),
         "densenet121": ('model/classification/DenseNet121500DataReplicated.keras', "DenseNet121"),
         "efficientnetv2b0": ('model/classification/EfficientNetV2B0500DataReplicated.keras', "EfficientNetV2B0"),
-        "inceptionv3": ('model/classification/InceptionV3500DataReplicated.keras', "InceptionV3"),
+        "inceptionv3": ('model_besar/classification/InceptionV3500DataReplicated.keras', "InceptionV3"),
         
         # Mobile-optimized models
         "mobilenet": ('model/classification/MobileNet500DataReplicated.keras', "MobileNet"),
@@ -212,10 +212,10 @@ def get_model_mapping():
         "mobilenetv3_small": ('model/classification/MobileNetV3Small500DataReplicated.keras', "MobileNetV3Small"),
         
         # ResNet family
-        "resnet50": ('model/classification/ResNet50500DataReplicated.keras', "ResNet50"),
-        "resnet101": ('model/classification/ResNet101500DataReplicated.keras', "ResNet101"),
-        "resnet50v2": ('model/classification/ResNet50V2500DataReplicated.keras', "ResNet50V2"),
-        "resnet101v2": ('model/classification/ResNet101V2500DataReplicated.keras', "ResNet101V2"),
+        "resnet50": ('model_besar/classification/ResNet50500DataReplicated.keras', "ResNet50"),
+        "resnet101": ('model_besar/classification/ResNet101500DataReplicated.keras', "ResNet101"),
+        "resnet50v2": ('model_besar/classification/ResNet50V2500DataReplicated.keras', "ResNet50V2"),
+        "resnet101v2": ('model_besar/classification/ResNet101V2500DataReplicated.keras', "ResNet101V2"),
     }
 
 def get_input_size(model_name):
