@@ -190,13 +190,13 @@ def get_model_mapping():
     """Get consistent model mapping used across the application"""
     return {
         # Transformer-based models
-        "vit": ('model/classification/vit_model_plankton', "vit"),
-        "bit": ('model/classification/bit_model_plankton', "bit"),
-        "swin": ('model/classification/swin_model_plankton', "swin"),
+        "vit": ('model_besar/classification/vit_model_plankton', "vit"),
+        "bit": ('model_besar/classification/bit_model_plankton', "bit"),
+        "swin": ('model_besar/classification/swin_model_plankton', "swin"),
         
         # CNN-based models
-        "conv": ('model/classification/conv_model_plankton', "conv"),
-        "regnet": ('model/classification/regnet_model_plankton', "regnet"),
+        "conv": ('model_besar/classification/conv_model_plankton', "conv"),
+        "regnet": ('model_besar/classification/regnet_model_plankton', "regnet"),
         
         # Modern architectures (.keras files)
         "convnext_small": ('model_besar/classification/ConvNeXtSmall500DataReplicated.keras', "ConvNeXtSmall"),
