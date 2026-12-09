@@ -442,14 +442,16 @@
     /* LOADING ANIMATION */
     
     #load {
-        width: 300px;
+        width: 320px;
         height: 30px;
-        margin-left: -150px;
+        margin-left: -160px;
     }
     
+    /* Zona tengah 224px -> spasi ~21px; font 20px agar 9 huruf tidak bertumpuk */
     #load div {
         width: 15px;
         height: 30px;
+        font-size: 20px;
     }
     
     /* WELCOME POPUP */
