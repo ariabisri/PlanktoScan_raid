@@ -1173,6 +1173,7 @@ body {
 }
 
 /* Delay antar huruf 0.15s (mendukung hingga 9 huruf) */
+#load div:nth-child(1) { animation-delay: 0s; }
 #load div:nth-child(2) { animation-delay: 0.15s; }
 #load div:nth-child(3) { animation-delay: 0.30s; }
 #load div:nth-child(4) { animation-delay: 0.45s; }
@@ -1182,11 +1183,13 @@ body {
 #load div:nth-child(8) { animation-delay: 1.05s; }
 #load div:nth-child(9) { animation-delay: 1.20s; }
 
-/* Zona tengah (28%-72% = 264px) cukup lebar agar 9 huruf tampil berjajar ~33px */
+/* Zona tengah 15%-85% (420px), ditempuh 1.6s (30%-70% dari 4s).
+   Spasi antar huruf = 420/1.6*0.15 = ~39px; 9 huruf butuh 8*0.15 = 1.2s < 1.6s,
+   jadi seluruh kata sempat tampil utuh bersamaan. */
 @keyframes move {
     0% { left: 0; opacity: 0; }
-    35% { left: 28%; transform: rotate(0deg); opacity: 1; }
-    65% { left: 72%; transform: rotate(0deg); opacity: 1; }
+    30% { left: 15%; transform: rotate(0deg); opacity: 1; }
+    70% { left: 85%; transform: rotate(0deg); opacity: 1; }
     100% { left: 100%; transform: rotate(-180deg); opacity: 0; }
 }
 
